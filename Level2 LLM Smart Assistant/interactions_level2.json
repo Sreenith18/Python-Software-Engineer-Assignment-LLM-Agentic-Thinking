@@ -1,0 +1,41 @@
+[
+    {
+        "timestamp": "2025-08-03 23:43:51.954452",
+        "user_input": "Hi",
+        "tool_used": "greeting",
+        "bot_response": "Hello! How can I help you today?"
+    },
+    {
+        "timestamp": "2025-08-03 23:43:57.292375",
+        "user_input": "\"What is 12 times 7?\"",
+        "tool_used": "calculator",
+        "expression": "\"what is 12 * 7?\"",
+        "bot_response": "The calculator tool is being used.\nThe result is: 84"
+    },
+    {
+        "timestamp": "2025-08-03 23:44:12.000196",
+        "user_input": "\"Add 45 and 30\"",
+        "tool_used": "calculator",
+        "expression": "\"45 + 30\"",
+        "bot_response": "The calculator tool is being used.\nThe result is: 75"
+    },
+    {
+        "timestamp": "2025-08-03 23:44:35.305832",
+        "user_input": "\"What is the capital of France?\"",
+        "tool_used": "LLM (direct)",
+        "bot_response": "The capital of France is Paris."
+    },
+    {
+        "timestamp": "2025-08-03 23:45:04.057003",
+        "user_input": "\"Multiply 9 and 8, and also tell me the capital of Japan.\"",
+        "tool_used": "none",
+        "bot_response": "I'm currently not able to handle multiple questions in a single input. Please ask one at a time."
+    },
+    {
+        "timestamp": "2025-08-03 23:45:22.062394",
+        "user_input": "Multiply 30 and 3",
+        "tool_used": "calculator",
+        "expression": "30 * 3",
+        "bot_response": "The calculator tool is being used.\nThe result is: 90"
+    }
+]
